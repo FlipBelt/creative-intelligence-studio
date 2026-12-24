@@ -12,7 +12,7 @@ ADR-001 已接受轻量路线：知识与图片元数据 → 候选 Brief → �
 
 两个项目 Skill 为 [创意研究员](.agents/skills/cis-creative-researcher/SKILL.md) 与 [电商策划师](.agents/skills/cis-commerce-planner/SKILL.md)。首轮采用通用 4.0 候选 Brief，款式与款号待指定；仅使用已授权知识库图片引用和元数据，不下载原图、不推断商用或第三方处理许可。真实设计文件及 DAM 登记仍须各自回执。
 
-本批保留现有素材站 v6，不修改 Web、Sites 配置或原始 V0.5，不提交、推送或部署。分阶段验收见 [验收口径](docs/acceptance.md)，当前任务与历史记录见 [TODO](docs/TODO.md)。
+本批保留现有素材站 v6，不修改 Web、Sites 配置或原始 V0.5，不提交、推送或部署。分阶段验收见 [验收口径](docs/acceptance.md)，当前开发任务仅在 [Linear](https://linear.app/flipbelt/project/ciscreative-intelligence-studio-8e2d31436d1d) 管理。
 
 当前产品定位：精选素材站与Agent工具入口。首页以发现、选择、来源及清单为核心；旧网页创作演示后置。v5曾保留旧创作输入框；本轮已完成素材优先首页、清单交接和旧版入口兼容的纠偏，已发布同一Sites v6（source da3b83d、部署succeeded），并刷新现有预览页确认无创作输入框；回执见Linear FBC-268。本机现有FBC-16知识图片元数据只读插件；正式DAM素材网关、原图及企业分发仍待接入，不以Mock或手工复制冒充。
 
@@ -48,7 +48,7 @@ FBC-243优先推进官方数据源研究和[FBC-245合成Reference Mock](tools/m
 1. [产品与实施架构](docs/architecture.md)
 2. [全局设计规范](DESIGN.md)
 3. [页面与交互契约](docs/ux-spec.md)
-4. [实施待办](docs/TODO.md)
+4. [Linear](https://linear.app/flipbelt/project/ciscreative-intelligence-studio-8e2d31436d1d)
 5. [验收清单](docs/acceptance.md)
 6. [用户原始 V0.5 架构](docs/sources/architecture-v0.5.md)
 
@@ -86,7 +86,7 @@ OpenDesign 参考对象已由用户确认：[nexu-io/open-design](https://github
 
 ## 2026-10-22 发布回执
 
-[FBC-245/268 PR4](https://github.com/FlipBelt/creative-intelligence-studio/pull/4)已创建，应用提交b018782经Host/Dev Container CI后发布Sites v5；[当前正式地址](https://creative-intelligence-studio.nianyi21j.chatgpt.site)，仍仅本人访问。主页交互已上线，Reference Mock仅为合成测试工具，真实数据源/生成/DAM未接入。PR保持开放，人工业务/视觉UAT另验；详细状态见docs/TODO.md及Linear。
+[FBC-245/268 PR4](https://github.com/FlipBelt/creative-intelligence-studio/pull/4)已创建，应用提交b018782经Host/Dev Container CI后发布Sites v5；[当前正式地址](https://creative-intelligence-studio.nianyi21j.chatgpt.site)，仍仅本人访问。主页交互已上线，Reference Mock仅为合成测试工具，真实数据源/生成/DAM未接入。PR保持开放，人工业务/视觉UAT另验；当前状态见 Linear。
 
 
 ## FBC-16：知识库图片引用只读插件

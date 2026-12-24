@@ -14,7 +14,7 @@
 
 后续真实设计需核对用户授权的文件/页面，并记录本次实际编辑、保存重开和交付回执；既有 FBC-7 文件不替代新试点成果。手工原生备份可用于基本交付，SDK 增强后置；DAM 登记需真实登记/版本/审核回执。千问保持暂停，现有 Sites v6 保留，本批无生产部署。
 
-执行与验收见 [TODO](TODO.md)、[分阶段验收](acceptance.md) 和 [本轮收口报告](research/cis-minimum-loop-closeout-2026-10-29.md)。
+执行与验收见 [Linear](https://linear.app/flipbelt/project/ciscreative-intelligence-studio-8e2d31436d1d)、[分阶段验收](acceptance.md) 和 [本轮收口报告](research/cis-minimum-loop-closeout-2026-10-29.md)。
 
 ## 2026-10-22 合成输入一致性门禁
 
