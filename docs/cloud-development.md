@@ -6,7 +6,7 @@
 
 只读回读确认：PR #2 已于 2026-10-16 合并，main 为 `5ed3e6e16e9fa391ec0f5d375ac637cdb090d467`。主分支保护已启用，要求 Host checks / Dev container checks、strict 和 enforce_admins，禁止 force push / deletion。以下“PR待审/保护未启用”是首批交付时的历史记录。
 
-本轮不再重复等待 Penpot：#12525 子项标为等待上游，独立实施 [FBC-267](https://linear.app/j21nianyi/issue/FBC-267) 合成输入包离线门禁。说明见 [输入包门禁](../tools/pilot-input/README.md)；新测试接入既有 `check:cloud`，本轮实际本地验证结果在 TODO 单独记录，不冒称新提交的 GitHub CI 已运行。实际权限、许可、备份恢复、真实客户端/DAM 回执及人工验收仍须逐项完成。
+本轮不再重复等待 Penpot：#12525 子项标为等待上游，独立实施 [FBC-267](https://linear.app/j21nianyi/issue/FBC-267) 合成输入包离线门禁。说明见 [输入包门禁](../tools/pilot-input/README.md)；新测试接入既有 `check:cloud`，本地验证结果记在对应 Linear 事项，不冒称新提交的 GitHub CI 已运行。实际权限、许可、备份恢复、真实客户端/DAM 回执及人工验收仍须逐项完成。
 
 ## 范围与输入
 
@@ -88,7 +88,7 @@ npm run test:mock
 | [FBC-235](https://linear.app/j21nianyi/issue/FBC-235) | 真实客户端与 DAM 回执 | 后续真实调用、设计师 UAT、登记 ID |
 | [FBC-236](https://linear.app/j21nianyi/issue/FBC-236) | 实际权限、公开边界与恢复 | 后续真实隔离验证 |
 
-本仓 `docs/TODO.md` 继续保留开发待办真源。Linear 同步执行状态、优先级、依赖和证据：交付/验收定义经仓库 PR 更新后回写 Linear，状态和回执经 Linear 回读后更新本仓记录；冲突明确记录待协调，不自动覆盖或依赖两个自由编辑副本。
+当前开发待办、范围、依赖、验收和状态只在 [Linear](https://linear.app/flipbelt/project/ciscreative-intelligence-studio-8e2d31436d1d) 维护。引用 GitHub 已有提交、PR 与检查结果。无需把回执抄回仓库。
 
 FBC-6/7/8 实测与本批工程准备可并行；FBC-9 仍决定真实 P1 主入口和降级方案。首轮真实闭环若用人工确认导入 DAM，必须取得真实版本、审核和登记回执；自动回流继续在 FBC-16/17 后置。
 
